@@ -1,0 +1,13 @@
+# Python 3.10+ required (tested with 3.12)
+
+# Core numerical computing
+numpy>=1.23
+
+# Deep learning framework
+torch>=2.2
+
+# Progress bars
+tqdm>=4.64
+
+# Experiment tracking and logging
+wandb>=0.16.0
